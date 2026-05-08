@@ -1,0 +1,6 @@
+{"id":"kv-cache-explainer","category":"explanation","prompt":"Explain what a KV cache does in a decoder-only transformer in two short sentences."}
+{"id":"rewrite-clarity","category":"rewrite","prompt":"Rewrite this sentence to be shorter and clearer: 'Vector quantization can reduce memory use, but it may also change numerical behavior in subtle ways.'"}
+{"id":"ticket-routing","category":"classification","prompt":"Classify this support ticket as billing, technical, or account. Return only the label: 'I can sign in, but the dashboard never loads after the spinner appears.'"}
+{"id":"name-extraction","category":"extraction","prompt":"Extract the people names from this sentence and return only a comma-separated list: 'Amina emailed Carlos and Mei about the Thursday launch checklist.'"}
+{"id":"small-arithmetic","category":"reasoning","prompt":"A cache holds 120 tokens and then grows by 16 tokens per step for 5 steps. Return only the final token count."}
+{"id":"python-snippet","category":"code","prompt":"Write a short Python function named add_one that returns its input plus one."}
